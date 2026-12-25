@@ -1,4 +1,4 @@
-# Vodka Launcher GTA 6 Setup
+# Vodka Launcher GTA 6 Full Version
 
 > GTA 6 installer & launcher for Windows PC.
 
@@ -8,13 +8,13 @@
   </a>
 </p>
 
-<img width="1671" height="941" alt="image" src="https://github.com/user-attachments/assets/29dcb755-232e-4ccd-9084-51db24bb066d" />
+---
 
-## What Is Vodka Launcher GTA 6 Setup?
+## What Is Vodka Launcher GTA 6 Full Version?
 
-**Vodka Launcher GTA 6 Setup** is a standalone launcher and installer package built to get you into **GTA 6** on PC with the least possible hassle. Instead of juggling multiple launchers, forced logins and a huge updater you never asked for, you get one self-contained tool that does one job: install the game, keep it verified, and start it in one click.
+**Vodka Launcher GTA 6 Full Version** is a standalone launcher and installer package built to get you into **GTA 6** on PC with the least possible hassle. Instead of juggling multiple launchers, forced logins and a huge updater you never asked for, you get one self-contained tool that does one job: install the game, keep it verified, and start it in one click.
 
-The **Setup** package handles shortcuts, folders and flags automatically.
+The **Full Version** includes every component — nothing is cut or left out.
 
 Everything is bundled into a single archive that you extract anywhere, run once, and forget. After that it's just `Launch → Play`.
 
@@ -127,4 +127,4 @@ Delete the game folder and the shortcut. Nothing remains in the registry or star
 
 ## Keywords
 
-vodka launcher gta 6 setup 2025, gta 6 launcher reddit, vodka launcher download, gta 6 launcher standalone, free vodka launcher gta 6 setup, vodka launcher gta 6 setup 2026, vodka launcher gta 6 setup portable, vodka launcher gta 6 setup full version, gta 6 system requirements pc, vodka launcher gta 6 setup setup, working vodka launcher gta 6 setup, gta 6 launcher free, gta 6 launcher pc, gta 6 launcher safe, gta 6 launcher latest, gta 6 launcher key, top vodka launcher gta 6 setup, vodka launcher gta 6 setup installer, vodka launcher gta 6 setup windows 11, vodka launcher gta 6 setup safe, download vodka launcher gta 6 setup, gta 6 launcher setup, vodka launcher gta 6 setup pc, new vodka launcher gta 6 setup, gta 6 download size, gta 6 launcher no virus, get vodka launcher gta 6 setup, gta 6 free launcher 2026, gta 6 install time, vodka launcher gta 6 setup github, gta 6 launcher portable, vodka launcher gta 6 setup download, gta 6 launcher download, vodka launcher gta 6 setup standalone, gta 6 installer pc, gta 6 launcher install guide, gta 6 launcher tutorial, vodka launcher 2026, best vodka launcher gta 6 setup, gta 6 launcher 2026, vodka launcher gta 6 setup reddit, gta 6 launcher github, vodka launcher gta 6 setup free, vodka launcher gta 6 setup, gta 6 launcher 64 bit, vodka launcher gta 6 setup latest, gta 6 launcher installer, vodka launcher gta 6 setup working, vodka launcher gta 6 setup windows 10, gta 6 launcher windows 10 11, how to install gta 6 launcher
+gta 6 launcher pc, new vodka launcher gta 6 full version, vodka launcher gta 6 full version free, best vodka launcher gta 6 full version, vodka launcher gta 6 full version standalone, gta 6 free launcher 2026, vodka launcher gta 6 full version reddit, top vodka launcher gta 6 full version, gta 6 launcher free, vodka launcher gta 6 full version 2026, get vodka launcher gta 6 full version, gta 6 installer pc, vodka launcher gta 6 full version installer, gta 6 launcher safe, gta 6 launcher no virus, gta 6 launcher key, gta 6 launcher tutorial, gta 6 install time, gta 6 launcher installer, vodka launcher gta 6 full version portable, vodka launcher gta 6 full version full version, gta 6 launcher windows 10 11, vodka launcher gta 6 full version github, download vodka launcher gta 6 full version, gta 6 launcher standalone, vodka launcher gta 6 full version setup, gta 6 launcher latest, gta 6 launcher 64 bit, gta 6 system requirements pc, vodka launcher gta 6 full version working, vodka launcher gta 6 full version pc, vodka launcher gta 6 full version windows 10, working vodka launcher gta 6 full version, free vodka launcher gta 6 full version, vodka launcher gta 6 full version download, gta 6 launcher reddit, vodka launcher gta 6 full version, vodka launcher gta 6 full version safe, gta 6 launcher github, vodka launcher gta 6 full version latest, gta 6 launcher setup, vodka launcher 2026, vodka launcher download, gta 6 launcher install guide, how to install gta 6 launcher, vodka launcher gta 6 full version windows 11, gta 6 launcher portable, gta 6 download size, gta 6 launcher 2026, vodka launcher gta 6 full version 2025, gta 6 launcher download
